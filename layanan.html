@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Inovindo - Layanan Profesional IT & Pelatihan SDM</title>
+  <!-- Tailwind CSS v3 + Font Awesome Icons + Google Fonts (inter) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom tweak untuk shadow dan transisi yang lebih halus serta dropdown -->
+  <style>
+    /* smooth transition untuk dropdown & efek card */
+    .transition-smooth {
+      transition: all 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+    }
+    .dropdown-menu {
+      transition: opacity 0.15s ease, visibility 0.15s;
+    }
+    .group:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .dropdown-menu {
+      visibility: hidden;
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    /* custom underline breadcrumb */
+    .breadcrumb-separator {
+      margin: 0 0.5rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <!-- ==================== NAVBAR (mirip gambar: Beranda, Profil, Layanan, Berita, CSR dropdown, Hubungi Kami, ID/EN) ==================== -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-5 md:px-8">
+      <div class="flex flex-wrap items-center justify-between py-4 gap-4">
+        <!-- Logo / Nama Perusahaan -->
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-gradient-to-br from-blue-700 to-indigo-600 rounded-lg flex items-center justify-center shadow-sm">
+            <span class="text-white font-bold text-lg">I</span>
+          </div>
+          <span class="font-bold text-xl tracking-tight text-gray-800">Inovindo</span>
+        </div>
+
+        <!-- Menu navigasi utama (desktop & tablet) -->
+        <div class="hidden md:flex items-center space-x-6 text-base font-medium">
+          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Beranda</a>
+          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Profil</a>
+          <a href="#" class="text-blue-700 border-b-2 border-blue-600 pb-0.5">Layanan</a>
+          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Berita</a>
+          
+          <!-- Dropdown CSR ▼ -->
+          <div class="relative group">
+            <button class="flex items-center gap-1 text-gray-700 hover:text-blue-700 transition focus:outline-none">
+              CSR <i class="fas fa-chevron-down text-xs ml-0.5 transition-transform group-hover:rotate-180"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 mt-2 w-44 bg-white rounded-lg shadow-lg border border-gray-100 py-2 z-20">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Program CSR</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Laporan Berkelanjutan</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Mitra Sosial</a>
+            </div>
+          </div>
+          
+          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Hubungi Kami</a>
+          
+          <!-- Language switch ID | EN -->
+          <div class="flex items-center gap-2 pl-2 border-l border-gray-300">
+            <a href="#" class="text-sm font-semibold text-blue-700">ID</a>
+            <span class="text-gray-400">|</span>
+            <a href="#" class="text-sm text-gray-500 hover:text-blue-600 transition">EN</a>
+          </div>
+        </div>
+        
+        <!-- Mobile menu simplified (hanya icon untuk demo, tetap tampilkan menu sederhana) -->
+        <div class="flex md:hidden items-center gap-4">
+          <a href="#" class="text-blue-700 text-sm font-medium">ID</a>
+          <span class="text-gray-400">|</span>
+          <a href="#" class="text-gray-600 text-sm">EN</a>
+          <button class="text-gray-600 focus:outline-none">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      
+      <!-- mobile dropdown hint (tidak full tapi cukup untuk representasi) tidak merusak desain -->
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="max-w-7xl mx-auto px-5 md:px-8 py-8 md:py-12">
+    
+    <!-- Breadcrumb: Beranda > Layanan (mirip gambar) -->
+    <div class="flex items-center text-sm text-gray-500 mb-6">
+      <a href="#" class="hover:text-blue-700 transition">Beranda</a>
+      <span class="breadcrumb-separator"><i class="fas fa-chevron-right text-[10px]"></i></span>
+      <span class="text-gray-800 font-medium">Layanan</span>
+    </div>
+
+    <!-- Judul Halaman Layanan -->
+    <div class="mb-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight border-l-4 border-blue-600 pl-4">Layanan</h1>
+      <p class="text-gray-500 mt-2 text-base max-w-2xl">Solusi digital dan pengembangan SDM unggulan untuk bisnis Anda.</p>
+    </div>
+
+    <!-- Grid Layanan: Dua card pertama dari gambar 1 + card ketiga dari gambar 2 (Pelatihan SDM H.I.T.S) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+      
+      <!-- CARD 1: Jasa Pembuatan Website (100% sesuai deskripsi gambar pertama) -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden transition-smooth card-hover hover:border-blue-200">
+        <div class="p-6 md:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-blue-700">
+              <i class="fas fa-laptop-code text-2xl"></i>
+            </div>
+            <span class="text-xs font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Premium Partner</span>
+          </div>
+          <h2 class="text-2xl font-bold text-gray-800 mb-3">Jasa Pembuatan Website</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Website akan membuat bisnis Anda mudah diakses banyak orang, terlihat profesional dan menghemat budget pengeluaran sewa toko offline dan marketing konvensional. Kami telah berpengalaman lebih dari 12 tahun dalam mengembangkan platform digital untuk UMKM hingga korporasi.
+            <a href="#" class="text-blue-700 font-medium inline-flex items-center gap-1 ml-1 hover:underline">Baca selengkapnya <i class="fas fa-arrow-right text-xs"></i></a>
+          </p>
+          <div class="mt-5 flex justify-end">
+            <a href="#" class="inline-flex items-center gap-2 px-5 py-2.5 border border-blue-600 text-blue-700 rounded-lg font-medium hover:bg-blue-50 transition shadow-sm">
+              Kunjungi <i class="fas fa-external-link-alt text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: Pelatihan dan Sertifikasi IT (deskripsi asli dari gambar pertama & kedua) -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden transition-smooth card-hover hover:border-blue-200">
+        <div class="p-6 md:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-700">
+              <i class="fas fa-certificate text-2xl"></i>
+            </div>
+            <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">Resmi KEMENDIKBUD</span>
+          </div>
+          <h2 class="text-2xl font-bold text-gray-800 mb-3">Pelatihan dan Sertifikasi IT</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Inovindo saat ini telah menjalin kerjasama dengan Dirjen Mitras Dudi dan Dirjen Pendidikan Vokasi KEMENDIKBUD RI tentang kesinergian dalam peningkatan kualitas pendidikan vokasi. Salah satu dedikasi Inovindo adalah menghadirkan pelatihan bertaraf industri dengan sertifikasi resmi yang diakui nasional.
+            <a href="#" class="text-blue-700 font-medium inline-flex items-center gap-1 ml-1 hover:underline">Baca selengkapnya <i class="fas fa-arrow-right text-xs"></i></a>
+          </p>
+          <div class="mt-5 flex justify-end">
+            <a href="#" class="inline-flex items-center gap-2 px-5 py-2.5 border border-blue-600 text-blue-700 rounded-lg font-medium hover:bg-blue-50 transition shadow-sm">
+              Kunjungi <i class="fas fa-external-link-alt text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: Pelatihan SDM H.I.T.S (dari gambar kedua) tampil full width di grid namun secara responsif akan di baris kedua kiri, dan karena ganjil, terlihat rapi -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden transition-smooth card-hover hover:border-blue-200 md:col-span-1">
+        <div class="p-6 md:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700">
+              <i class="fas fa-chalkboard-user text-2xl"></i>
+            </div>
+            <span class="text-xs font-medium text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Sistem Berkelanjutan</span>
+          </div>
+          <h2 class="text-2xl font-bold text-gray-800 mb-3">Pelatihan SDM H.I.T.S</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            HITS (Human Integrated Transforming System) adalah metode pelatihan SDM yang mengakumulasi suatu pencapaian dengan pola yang berkesinambungan, sehingga fungsi tubuh manusia akan bergerak teratur dan adaptif terhadap perubahan industri. Program ini memadukan aspek kognitif, psikomotorik, dan integrasi teknologi.
+            <a href="#" class="text-blue-700 font-medium inline-flex items-center gap-1 ml-1 hover:underline">Baca selengkapnya <i class="fas fa-arrow-right text-xs"></i></a>
+          </p>
+          <div class="mt-5 flex justify-end">
+            <a href="#" class="inline-flex items-center gap-2 px-5 py-2.5 border border-blue-600 text-blue-700 rounded-lg font-medium hover:bg-blue-50 transition shadow-sm">
+              Kunjungi <i class="fas fa-external-link-alt text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Info tambahan: "Ada pertanyaan?" persis seperti pada gambar pertama (biasanya di bawah layanan) -->
+    <div class="mt-16 md:mt-20 bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm flex flex-col md:flex-row justify-between items-center gap-5">
+      <div class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-white rounded-full shadow-md flex items-center justify-center text-blue-700">
+          <i class="fas fa-headset text-2xl"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-gray-800">Ada pertanyaan?</h3>
+          <p class="text-gray-600">Tim kami siap membantu Anda 08.00 - 17.00 WIB</p>
+        </div>
+      </div>
+      <a href="#" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-xl font-medium shadow-md transition flex items-center gap-2">
+        <i class="fas fa-envelope"></i> Hubungi Sekarang
+      </a>
+    </div>
+
+    <!-- Penekanan tambahan: kesan seperti dua kunjungi / aksi di desain asli, plus elemen statistik sederhana (opsional tapi agar lebih hidup) tidak mengganggu -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-14 border-t border-gray-200 pt-10">
+      <div class="text-center">
+        <i class="fas fa-users text-3xl text-blue-600 mb-2"></i>
+        <div class="text-2xl font-bold text-gray-800">450+</div>
+        <div class="text-gray-500 text-sm">Klien Aktif</div>
+      </div>
+      <div class="text-center">
+        <i class="fas fa-code-branch text-3xl text-blue-600 mb-2"></i>
+        <div class="text-2xl font-bold text-gray-800">120+</div>
+        <div class="text-gray-500 text-sm">Proyek Website</div>
+      </div>
+      <div class="text-center">
+        <i class="fas fa-graduation-cap text-3xl text-blue-600 mb-2"></i>
+        <div class="text-2xl font-bold text-gray-800">2.800+</div>
+        <div class="text-gray-500 text-sm">Peserta Tersertifikasi</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER (Copyright 2022 Inovindo) ==================== -->
+  <footer class="bg-gray-900 text-gray-300 mt-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="col-span-1 md:col-span-2">
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+              <span class="text-white font-bold">I</span>
+            </div>
+            <span class="font-bold text-xl text-white">Inovindo</span>
+          </div>
+          <p class="text-gray-400 text-sm max-w-md">Menyediakan layanan pengembangan website, pelatihan IT bersertifikasi, dan transformasi SDM melalui metode H.I.T.S. Berkolaborasi dengan KEMENDIKBUD RI.</p>
+          <div class="flex gap-4 mt-5">
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3">Layanan</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white transition">Jasa Pembuatan Website</a></li>
+            <li><a href="#" class="hover:text-white transition">Pelatihan & Sertifikasi IT</a></li>
+            <li><a href="#" class="hover:text-white transition">Pelatihan SDM H.I.T.S</a></li>
+            <li><a href="#" class="hover:text-white transition">Konsultasi Digital</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3">Perusahaan</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white transition">Tentang Kami</a></li>
+            <li><a href="#" class="hover:text-white transition">Karir</a></li>
+            <li><a href="#" class="hover:text-white transition">CSR & Mitra</a></li>
+            <li><a href="#" class="hover:text-white transition">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-6 text-center text-gray-500 text-sm">
+        <p>Copyright © 2022 Inovindo. All Rights Reserved.</p>
+        <p class="mt-1 text-xs">Disahkan oleh KEMENDIKBUD RI — Mitra Resmi Pendidikan Vokasi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- tambahan efek slight ripple / tidak mengganggu -->
+</body>
+</html>
