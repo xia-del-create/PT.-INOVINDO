@@ -6,87 +6,66 @@
     <title>Inovindo Digital Media - Berita</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="./dist/output.css"> 
+    
+    <link rel="stylesheet" href="src/output.css"> 
+    
     <style>
         body { font-family: 'Poppins', sans-serif; }
     </style>
 </head>
 <body class="bg-white text-gray-800 pb-10">
 
-   
-
-           
- 
-
- <!-- NAVBAR -->
-
-     <header class="absolute top-0 left-0 w-full z-50 bg-white shadow-sm">
-        <div class="w-full px-3 xl:px-8 py-1 flex items-center justify-between">
-          <!-- LOGO -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-gray-100">
+        <div class="w-full px-4 xl:px-8 py-1 flex items-center justify-between">
+          
           <div class="flex items-center">
-            <img src="img/logo.jpg" class="h-[72px] object-contain" />
+            <img src="img/logo.jpg" alt="Logo Inovindo" class="h-[72px] object-contain" />
           </div>
 
-          <!-- RIGHT -->
-          <div class="flex items-center gap-5">
-            <!-- MENU -->
-            <nav
-              class="hidden lg:flex items-center gap-6 text-[15px] tracking-wide">
-              <a href="index.html" class="hover:text-blue-500 transition"> Beranda </a>
-              <a href="profil.html" class="hover:text-blue-500 transition"> Profil </a>
-              <a href="layanan.html" class="hover:text-blue-500 transition"> Layanan </a>
-              <a href="berita.html" class="hover:text-blue-500 transition"> Berita </a>
-            <div class="relative group">
-                 <a
-                href="#"
-                class="hover:text-blue-500 transition flex items-center gap-1">
-                CSR
-                <span class="text-[10px] mt-[2px]">∨</span>
-              </a>
-
-              <!--DROPDOWN-->
-              <div class="absolute left-0 mt-1 bg-white shadow-lg rounded-md w-48 hidden group-hover:block">
-
-                <a href="https://daaruladzkar.com/" target="_blank" class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition">
-                  Yayasan Daarul Adzkar
+          <div class="flex items-center gap-6">
+            
+            <nav class="hidden lg:flex items-center gap-6 text-[15px] font-medium tracking-wide text-gray-600">
+              <a href="index.html" class="hover:text-blue-500 transition">Beranda</a>
+              <a href="profil.html" class="hover:text-blue-500 transition">Profil</a>
+              <a href="layanan.html" class="hover:text-blue-500 transition">Layanan</a>
               
+              <a href="berita.html" class="text-blue-500 font-semibold border-b-2 border-blue-500 pb-1">Berita</a>
+              
+              <div class="relative group py-2">
+                <a href="#" class="hover:text-blue-500 transition flex items-center gap-1">
+                  CSR
+                  <i class="fas fa-chevron-down text-[10px] mt-[2px]"></i>
                 </a>
 
-                <a href="https://nur-afiat.com/" target="_blank" class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition">
-                  Yayasan Nur Afiat
-                </a>
-
+                <div class="absolute left-0 mt-2 bg-white shadow-lg rounded-md w-48 hidden group-hover:block border border-gray-100 z-50">
+                  <a href="https://daaruladzkar.com/" target="_blank" class="block px-4 py-2.5 text-sm hover:bg-gray-50 hover:text-blue-500 transition border-b border-gray-50">
+                    Yayasan Daarul Adzkar
+                  </a>
+                  <a href="https://nur-afiat.com/" target="_blank" class="block px-4 py-2.5 text-sm hover:bg-gray-50 hover:text-blue-500 transition">
+                    Yayasan Nur Afiat
+                  </a>
+                </div>
               </div>
-            </div>
 
-              <a
-                href="hubungikami.html"
-                class="hover:text-blue-500 transition whitespace-nowrap"
-              >
+              <a href="hubungikami.html" class="hover:text-blue-500 transition whitespace-nowrap">
                 Hubungi Kami
               </a>
-            
             </nav>
 
-            <!-- LANGUAGE -->
-            <div class="flex items-center overflow-hidden">
-              <button class="bg-blue-500 text-white px-4 py-3 text-[15px]">
+            <div class="flex items-center rounded-md overflow-hidden border border-gray-200 text-sm font-semibold">
+              <button class="bg-blue-500 text-white px-4 py-2 transition hover:bg-blue-600">
                 ID
               </button>
-
-              <button class="bg-[#efefef] text-gray-500 px-4 py-3 text-[15px]">
+              <button class="bg-[#efefef] text-gray-500 px-4 py-2 transition hover:bg-gray-200">
                 EN
               </button>
             </div>
+
           </div>
         </div>
+    </header>
 
-        
-      </header>
-
-
-
-
+    <div class="h-24"></div>
 
     <main class="max-w-[1200px] mx-auto px-5 mt-10">
         
@@ -107,7 +86,7 @@
             
             <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col border border-gray-50">
                 <div class="relative h-[250px] w-full">
-                    <img src="berita1.jpg" alt="Penghargaan PT. Inovindo" class="w-full h-full object-cover">
+                    <img src="img/berita 1.webp" alt="Penghargaan PT. Inovindo" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-4 flex items-end">
                         <h3 class="text-[0.95rem] font-semibold text-white leading-snug">
                             Penghargaan PT. Inovindo Digital Media dalam Rapat Koordinasi Evaluasi Program Vokasi Berstandar Industri 2024
@@ -126,7 +105,7 @@
 
             <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col border border-gray-50">
                 <div class="relative h-[250px] w-full">
-                    <img src="berita2.jpg" alt="Partisipasi PT. Inovindo" class="w-full h-full object-cover">
+                    <img src="img/berita2.webp" alt="Partisipasi PT. Inovindo" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-4 flex items-end">
                         <h3 class="text-[0.95rem] font-semibold text-white leading-snug">
                             Partisipasi PT. Inovindo Digital Media dalam Rapat Koordinasi Evaluasi Program Vokasi Berstandar Industri 2024
@@ -145,7 +124,7 @@
 
             <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col border border-gray-50">
                 <div class="relative h-[250px] w-full">
-                    <img src="berita3.jpg" alt="Peresmian Laboratorium" class="w-full h-full object-cover">
+                    <img src="img/berita3.webp" alt="Peresmian Laboratorium" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-4 flex items-end">
                         <h3 class="text-[0.95rem] font-semibold text-white leading-snug">
                             Peresmian Laboratorium Inovindo di SMK Lentera Bangsa Karawang: Langkah Nyata Membangun Generasi Digital
@@ -174,16 +153,12 @@
 
     <footer class="text-center mt-16 pt-5 border-t border-gray-100">
         <div class="flex justify-center gap-3 mb-4">
-            <a href="https://tiktok.com" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-tiktok"></i></a>
-            <a href="https://instagram.com" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-instagram"></i></a>
-            <a href="https://facebook.com" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="img/tiktok.png" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-tiktok"></i></a>
+            <a href="img/ig.png" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-instagram"></i></a>
+            <a href="img/fb.png" target="_blank" class="w-9 h-9 bg-[#2c3e50] text-white rounded flex items-center justify-center text-sm hover:-translate-y-0.5 transition"><i class="fab fa-facebook-f"></i></a>
         </div>
         <p class="text-xs text-gray-500">Copyright © 2022 <span class="font-bold">Inovindo</span>. All Rights Reserved.</p>
     </footer>
-
-    <a href="https://wa.me/628123456789" target="_blank" class="fixed bottom-6 right-6 bg-[#7fa13c] text-white py-2.5 px-4 rounded-full text-xs font-medium shadow-md flex items-center gap-2 z-50 hover:bg-[#6b8a30] transition">
-        <i class="fab fa-whatsapp text-base"></i> Ada pertanyaan?
-    </a>
 
 </body>
 </html>

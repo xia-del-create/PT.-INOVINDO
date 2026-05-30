@@ -53,24 +53,35 @@
 
         <!-- Menu navigasi utama (desktop & tablet) -->
         <div class="hidden md:flex items-center space-x-6 text-base font-medium">
-          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Beranda</a>
-          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Profil</a>
-          <a href="#" class="text-blue-700 border-b-2 border-blue-600 pb-0.5">Layanan</a>
-          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Berita</a>
-          
-          <!-- Dropdown CSR ▼ -->
-          <div class="relative group">
-            <button class="flex items-center gap-1 text-gray-700 hover:text-blue-700 transition focus:outline-none">
-              CSR <i class="fas fa-chevron-down text-xs ml-0.5 transition-transform group-hover:rotate-180"></i>
-            </button>
-            <div class="dropdown-menu absolute left-0 mt-2 w-44 bg-white rounded-lg shadow-lg border border-gray-100 py-2 z-20">
-              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Program CSR</a>
-              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Laporan Berkelanjutan</a>
-              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Mitra Sosial</a>
+          <a href="index.html" class="text-gray-700 hover:text-blue-700 transition">Beranda</a>
+          <a href="profil.html" class="text-gray-700 hover:text-blue-700 transition">Profil</a>
+          <a href="layanan.html" class="text-blue-700 border-b-2 border-blue-600 pb-0.5">Layanan</a>
+          <a href="berita.html" class="text-gray-700 hover:text-blue-700 transition">Berita</a>
+             <div class="relative group">
+              <a
+                href="#"
+                class="hover:text-blue-500 transition flex items-center gap-1">
+                CSR
+                <span class="text-[10px] mt-[2px]">∨</span>
+              </a>
+
+              <!--DROPDOWN-->
+              <div class="absolute left-0 mt-1 bg-white shadow-lg rounded-md w-48 hidden group-hover:block">
+
+                <a href="https://daaruladzkar.com/" target="_blank" class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition">
+                  Yayasan Daarul Adzkar
+              
+                </a>
+
+                <a href="https://nur-afiat.com/" target="_blank" class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition">
+                  Yayasan Nur Afiat
+                </a>
+
+              </div>
             </div>
-          </div>
+            
           
-          <a href="#" class="text-gray-700 hover:text-blue-700 transition">Hubungi Kami</a>
+          <a href="hubungikami.html" class="text-gray-700 hover:text-blue-700 transition">Hubungi Kami</a>
           
           <!-- Language switch ID | EN -->
           <div class="flex items-center gap-2 pl-2 border-l border-gray-300">
