@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="src/output.css" />
+    <title>PT.INOVINDO</title>
+  </head>
+
+  <body class="bg-[#f3f3f3] font-sans text-gray-800">
+    <!-- HERO -->
+    <section class="relative w-full h-screen overflow-hidden">
+      <!-- BG IMAGE -->
+      <img
+        src="img/bg.jpeg"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+
+      <!-- DARK OVERLAY -->
+      <div class="absolute inset-0"></div>
+
+      <!-- NAVBAR -->
+      <header class="absolute top-0 left-0 w-full z-50 bg-white shadow-sm">
+        <div class="w-full px-3 xl:px-8 py-1 flex items-center justify-between">
+          <!-- LOGO -->
+          <div class="flex items-center">
+            <img src="img/logo.jpg" class="h-[72px] object-contain" />
+          </div>
+
+          <!-- RIGHT -->
+          <div class="flex items-center gap-5">
+            <!-- MENU -->
+            <nav
+              class="hidden lg:flex items-center gap-6 text-[15px] tracking-wide"
+            >
+              <a href="index.html" class="hover:text-blue-500 transition">
+                Beranda
+              </a>
+              <a href="profil.html" class="hover:text-blue-500 transition">
+                Profil
+              </a>
+              <a href="layanan.html" class="hover:text-blue-500 transition">
+                Layanan
+              </a>
+              <a href="berita.html" class="hover:text-blue-500 transition">
+                Berita
+              </a>
+              <div class="relative group">
+                <a
+                  href="#"
+                  class="hover:text-blue-500 transition flex items-center gap-1"
+                >
+                  CSR
+                  <span class="text-[10px] mt-[2px]">∨</span>
+                </a>
+
+                <!--DROPDOWN-->
+                <div
+                  class="absolute left-0 mt-1 bg-white shadow-lg rounded-md w-48 hidden group-hover:block"
+                >
+                  <a
+                    href="https://daaruladzkar.com/"
+                    target="_blank"
+                    class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition"
+                  >
+                    Yayasan Daarul Adzkar
+                  </a>
+
+                  <a
+                    href="https://nur-afiat.com/"
+                    target="_blank"
+                    class="block px-4 py-2 hover:bg-gray-100 hover:text-blue-500 transition"
+                  >
+                    Yayasan Nur Afiat
+                  </a>
+                </div>
+              </div>
+
+              <a
+                href="hubungikami.html"
+                class="hover:text-blue-500 transition whitespace-nowrap"
+              >
+                Hubungi Kami
+              </a>
+            </nav>
+
+            <!-- LANGUAGE -->
+            <div class="flex items-center overflow-hidden">
+              <button class="bg-blue-500 text-white px-4 py-3 text-[15px]">
+                ID
+              </button>
+
+              <button class="bg-[#efefef] text-gray-500 px-4 py-3 text-[15px]">
+                EN
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="h-24"></div>
+
+      <!-- CONTENT -->
+      <div
+        class="relative z-20 h-full flex items-center justify-end px-8 xl:px-28"
+      >
+        <div class="max-w-[720px]">
+          <!-- TEXT BOX -->
+          <div class="bg-[#f3f3f3] px-10 xl:px-10 py-4 shadow-lg">
+            <h1
+              class="text-[20px] xl:text-[30px] font-black uppercase text-gray-600 leading-none tracking-[1px] whitespace-nowrap"
+            >
+              MAU BIKIN WEBSITE?
+            </h1>
+          </div>
+
+          <!-- BUTTON -->
+          <div class="flex justify-end">
+            <a href="https://inovindoweb.com/" target="_blank"
+              ><button
+                class="bg-blue-500 hover:bg-[#f3f3f3] hover:text-[#000000] transition text-white text-[20px] px-8 py-2 shadow-lg"
+              >
+                Klik Disini
+              </button></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRAPPER -->
+    <div class="max-w-[1200px] mx-auto bg-white">
+      <!--PROFIL-->
+      <!-- Profil Perusahaan -->
+      <section class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <!-- Gambar -->
+            <div>
+              <img
+                src="img/profil.jpeg"
+                alt="Profil Perusahaan"
+                class="w-full rounded-lg object-cover"
+              />
+            </div>
+
+            <!-- Konten -->
+            <div>
+              <h2 class="text-4xl font-bold text-gray-800 mb-6">
+                Profil Perusahaan
+              </h2>
+
+              <p class="text-gray-500 leading-relaxed text-lg mb-8">
+                Berdiri di Bandung pada tanggal 10 November 2010 dengan Akta
+                Pendirian No. 2 oleh Notaris Wilman Kusumajaya, SH., MKN.
+                Merupakan perusahaan Teknologi Informasi yang memiliki tenaga
+                ahli muda yang berkompeten dan senantiasa mengutamakan pelayanan
+                yang prima untuk klien maupun partner perusahaan.
+              </p>
+
+              <a
+                href="https://inovindoweb.com/"
+                target="_blank"
+                class="inline-flex items-center gap-2 text-gray-700 text-lg hover:text-blue-600 transition"
+              >
+                Profil lengkap
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-5 h-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAYANAN -->
+      <section class="py-24 px-10">
+        <!-- TITLE -->
+        <div class="text-center mb-20 relative">
+          <h2 class="text-6xl font-bold text-black">Layanan</h2>
+
+          <div class="flex justify-center gap-1 mt-6">
+            <div class="w-1.5 h-6 bg-blue-600 mt-4"></div>
+            <div class="w-1.5 h-10 bg-blue-600"></div>
+            <div class="w-1.5 h-6 bg-blue-600"></div>
+          </div>
+
+          <!-- dekor -->
+          <div class="absolute right-0 top-0 hidden lg:block">
+            <div class="grid grid-cols-5 gap-2 opacity-50">
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+              <div class="w-2 h-2 bg-gray-400 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="grid md:grid-cols-3 gap-12">
+          <!-- ITEM -->
+          <div class="text-center">
+            <img src="img/jasapembuatan.webp" class="h-23 mx-auto mb-5" />
+
+            <h3 class="text-3xl font-medium mb-5">Jasa Pembuatan Website</h3>
+
+            <p class="text-[15px] text-justify leading-6 text-gray-600">
+              Website akan membuat bisnis Anda mudah diakses banyak orang,
+              terlihat profesional dan menghemat budget pengeluaran sewa toko
+              offline dan marketing konvensional. Kami telah berpengalaman lebih
+              dari 10 tahun dalam menangani proyek pembuatan website, memiliki
+              tenaga ahli muda yang berkompeten dan senantiasa mengutamakan
+              pelayanan prima.
+            </p>
+
+            <a href="https://inovindoweb.com/" target="_blank"
+              ><button
+                class="mt-8 bg-blue-500 hover:bg-blue-600 transition text-white px-12 py-3 rounded-full"
+              >
+                Kunjungi →
+              </button></a
+            >
+          </div>
+
+          <!-- ITEM -->
+          <div class="text-center">
+            <img src="img/IT.webp" class="h-23 mx-auto mb-5" />
+
+            <h3 class="text-3xl font-medium mb-5">
+              Pelatihan dan Sertifikasi IT
+            </h3>
+
+            <p class="text-[15px] text-justify leading-6 text-gray-600">
+              Inovindo saat ini telah menjalin kerjasama dengan Dirjen Mitras
+              Dudi dan Dirjen Pendidikan Vokasi KEMENDIKBUD RI tentang
+              kesinergian dalam peningkatan kualitas pendidikan vokasi. Salah
+              satu dedikasi Inovindo dalam dunia pendidikan adalah menjalin
+              kerjasama berkelanjutan dengan Sekolah Menengah Kejuruan (SMK).
+            </p>
+
+            <a href="https://inovindoacademy.com/" target="_blank">
+              <button
+                class="mt-8 bg-blue-500 hover:bg-blue-600 transition text-white px-12 py-3 rounded-full"
+              >
+                Kunjungi →
+              </button></a
+            >
+          </div>
+
+          <!-- ITEM -->
+          <div class="text-center">
+            <img src="img/SDM.webp" class="h-23 mx-auto mb-5" />
+
+            <h3 class="text-3xl font-medium mb-5">Pelatihan SDM H.I.T.S</h3>
+
+            <p class="text-[15px] text-justify leading-6 text-gray-600">
+              HITS (Human Integrated Transforming System) adalah metode
+              pelatihan SDM yang mengakumulasi suatu pencapaian dengan pola yang
+              berkesinambungan, sehingga fungsi tubuh manusia akan bergerak
+              teratur dan aktif secara maksimal, menghasilkan pencapaian yang
+              efektif sejalan dengan perkembangan masa dan peradaban.
+            </p>
+
+            <a
+              href="https://api.whatsapp.com/send/?phone=628562251196&text&type=phone_number&app_absent=0"
+              target="_blank"
+              ><button
+                class="mt-8 bg-blue-500 hover:bg-blue-600 transition text-white px-12 py-3 rounded-full"
+              >
+                Kunjungi →
+              </button></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- BERITA -->
+      <section class="px-10 py-24 bg-[#f7f7f7]">
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- LEFT -->
+          <div>
+            <div class="rounded-3xl overflow-hidden shadow-lg">
+              <img
+                src="img/penghargaan.webp"
+                class="w-full h-[420px] object-cover"
+              />
+
+              <div class="p-8 bg-white">
+                <h2 class="text-4xl font-bold leading-tight mb-5">
+                  Penghargaan PT.Inovindo Digital Media
+                </h2>
+
+                <p class="text-gray-600 leading-8">
+                  Alhamdulillah, di penghujung tahun 2024, PT. Inovindo Digital
+                  Media diberi kehormatan menerima penghargaan dari BMTI
+                  KEMDIKBUD RI sebagai salah satu mitra industri terbaik. Ini
+                  berkat Rahmat Allah …
+                </p>
+
+                <a href="berita-penghargaan.html"
+                  ><button
+                    class="mt-8 bg-blue-500 hover:bg-blue-600 text-white px-10 py-3 rounded-full"
+                  >
+                    Baca selengkapnya →
+                  </button></a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+          <div>
+            <div class="mb-12">
+              <h2 class="text-6xl font-bold leading-none">Berita</h2>
+
+              <div class="w-40 h-2 bg-black mt-4 relative rounded-full">
+                <div
+                  class="absolute -right-4 -top-1 w-3 h-3 bg-blue-500 rounded-full"
+                ></div>
+              </div>
+            </div>
+
+            <!-- LIST -->
+            <div class="space-y-8">
+              <!-- item -->
+              <div class="flex gap-5">
+                <img
+                  src="img/b1.webp"
+                  class="w-40 h-28 rounded-xl object-cover"
+                />
+
+                <div>
+                  <h3 class="font-light-bold text-sm leading-snug mb-2">
+                    Partisipasi PT. Inovindo Digital Media dalam Rapat
+                    Koordinasi Evaluasi Program Vokasi Berstandar Industri 2024
+                  </h3>
+
+                  <a
+                    href="berita-partisipasi.html"
+                    class="text-gray-500 text-sm"
+                  >
+                    Baca Selengkapnya →
+                  </a>
+                </div>
+              </div>
+
+              <!-- item -->
+              <div class="flex gap-5">
+                <img
+                  src="img/b2.webp"
+                  class="w-40 h-28 rounded-xl object-cover"
+                />
+
+                <div>
+                  <h3 class="font-light-bold text-sm leading-snug mb-2">
+                    Peresmian Laboratorium Inovindo di SMK Lentera Bangsa
+                    Karawang: Langkah Nyata Membangun Generasi Digital
+                  </h3>
+
+                  <a
+                    href="berita-peresmian-lab.html"
+                    class="text-gray-500 text-sm"
+                  >
+                    Baca Selengkapnya →
+                  </a>
+                </div>
+              </div>
+
+              <!-- item -->
+              <div class="flex gap-5">
+                <img
+                  src="img/b3.webp"
+                  class="w-40 h-28 rounded-xl object-cover"
+                />
+
+                <div>
+                  <h3 class="font-light-bold text-sm leading-snug mb-2">
+                    Direktur Utama dan Tim Manajerial PT. Inovindo Digital Media
+                    Menghadiri Rapat Koordinasi Program Kerja 2024 Bersama BMTI
+                    KEMENDIKBUD RI
+                  </h3>
+
+                  <a
+                    href="berita-rapatkoordinasi.html"
+                    class="text-gray-500 text-sm"
+                  >
+                    Baca Selengkapnya →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-10">
+              <a href="berita.html" class="font-semibold text-lg"> Berita → </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIAL -->
+      <!-- SWIPER CSS -->
+      <section class="relative overflow-hidden py-16">
+        <!-- Background -->
+        <div class="absolute inset-0">
+          <img src="img/bgt.jpg" class="w-full h-full object-cover" />
+
+          <div class="absolute inset-0 bg-white/30 backdrop-blur-sm"></div>
+
+          <div
+            class="absolute inset-0 bg-white/20"
+            style="clip-path: polygon(50% 0%, 85% 0%, 55% 100%, 20% 100%)"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-6">
+          <!-- Title -->
+          <h2 class="text-5xl font-light text-gray-800">Testimonial</h2>
+
+          <div class="flex items-center mt-3 mb-10">
+            <div class="w-60 h-1.5 bg-gray-800 rounded-full"></div>
+            <div class="w-5 h-1.5 bg-blue-500 rounded-full ml-2"></div>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-10 items-start">
+            <!-- LEFT -->
+            <div>
+              <!-- Pagination -->
+              <div
+                class="flex flex-row absolute left-1/2 top-[90px] -translate-x-1/2 z-30"
+              >
+                <div class="swiper-pagination"></div>
+              </div>
+              <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+                  <!-- Slide 1 -->
+                  <div class="swiper-slide">
+                    <div class="flex items-center gap-5">
+                      <div class="relative">
+                        <img
+                          src="img/gamal.webp"
+                          class="w-32 h-32 rounded-full object-cover"
+                        />
+
+                        <div
+                          class="absolute bottom-0 right-0 w-14 h-14 bg-white rounded-full shadow flex items-center justify-center"
+                        >
+                          <img src="img/logotestimonial.png" class="w-9" />
+                        </div>
+                      </div>
+
+                      <div>
+                        <p class="text-gray-500 text-lg">Tokoh Pemuda</p>
+
+                        <h3 class="text-3xl font-semibold">Dr. Gamal</h3>
+                      </div>
+                    </div>
+
+                    <div class="relative mt-6">
+                      <div
+                        class="absolute -top-2 left-10 w-5 h-5 bg-white rotate-45"
+                      ></div>
+
+                      <div class="bg-white p-6 rounded-2xl shadow-sm relative">
+                        <div
+                          class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-gray-400"
+                        ></div>
+
+                        <p class="text-lg leading-9">
+                          membuat website personal branding di Inovindo sesuai
+                          espektasi, terima kasih Inovindo
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="relative flex flex-col items-center">
+              <!-- WRAPPER CARD -->
+              <div class="relative w-[520px] h-[250px]">
+                <!-- CARD -->
+                <div
+                  class="relative w-full h-full rounded-[60px] bg-gradient-to-r from-blue-900 via-blue-700 to-blue-500 overflow-hidden px-12 py-10"
+                >
+                  <!-- QUOTE -->
+                  <div
+                    class="absolute top-3 left-8 text-[200px] leading-none text-white/15 font-serif"
+                  >
+                    “
+                  </div>
+
+                  <!-- ISI -->
+                  <div class="h-full flex items-center mt-5">
+                    <p class="relative text-white italic text-1xl leading-5">
+                      “Kami sangat senang 5 tahun ini bisa terus menjalin
+                      kerjasama baik dengan Inovindo.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROFIL DWI -->
+              <div class="flex items-center gap-4 mt-5">
+                <div class="relative">
+                  <img
+                    src="img/dwi.webp"
+                    class="w-20 h-20 rounded-full object-cover"
+                  />
+
+                  <div
+                    class="absolute bottom-0 right-0 w-8 h-8 bg-white rounded-full shadow flex items-center justify-center"
+                  >
+                    <img src="img/logotestimonial.png" class="w-5" />
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl font-semibold text-gray-800">Dwi</h3>
+
+                  <p class="text-gray-900 text-sm">
+                    BBPPMPV BMTI KEMENDIKBUD RI
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KLIEN -->
+      <section class="py-24 px-10 text-center">
+        <h2 class="text-6xl font-bold">Klien</h2>
+
+        <div class="flex justify-center gap-1 mt-6 mb-20">
+          <div class="w-1.5 h-6 bg-blue-600 mt-4"></div>
+          <div class="w-1.5 h-10 bg-blue-600"></div>
+          <div class="w-1.5 h-6 bg-blue-600"></div>
+        </div>
+
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-14 items-center"
+        >
+          <img src="img/k1.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k2.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k3.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k4.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k5.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k6.webp" class="mx-auto h-25 object-contain" />
+
+          <img src="img/k7.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k8.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k9.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k10.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k11.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k12.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/13.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/k14.webp" class="mx-auto h-25 object-contain" />
+        </div>
+      </section>
+
+      <!-- ASOSIASI -->
+      <section class="py-24 px-10 text-center bg-[#ffffff]">
+        <h2 class="text-6xl font-bold">Asosiasi</h2>
+
+        <div class="flex justify-center gap-1 mt-6 mb-20">
+          <div class="w-1.5 h-6 bg-blue-600 mt-4"></div>
+          <div class="w-1.5 h-10 bg-blue-600"></div>
+          <div class="w-1.5 h-6 bg-blue-600"></div>
+        </div>
+
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-14 items-center"
+        >
+          <img src="img/s1.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s2.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s3.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s4.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s5.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s6.webp" class="mx-auto h-25 object-contain" />
+          <img src="img/s7.webp" class="mx-auto h-25 object-contain" />
+        </div>
+
+        <!-- SOCIAL -->
+        <footer class="bg-white border-t border-gray-100 py-8">
+          <div
+            class="max-w-6xl mx-auto px-4 flex flex-col items-center space-y-4"
+          >
+            <div class="flex items-center space-x-3">
+              <a
+                href="https://www.tiktok.com/@jasawebsitebandung"
+                target="_blank"
+                class="w-8 h-8 bg-black text-white rounded flex items-center justify-center hover:opacity-80 transition"
+              >
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.01 1.63 4.14.99 1.12 2.37 1.83 3.84 2.05v3.74c-1.74-.06-3.41-.65-4.78-1.74-.15-.12-.29-.26-.42-.41v5.99c-.04 2.36-.93 4.64-2.53 6.31-1.8 1.94-4.43 2.97-7.09 2.76-2.54-.15-4.91-1.49-6.32-3.64-1.52-2.22-1.92-5.07-1.1-7.61.76-2.45 2.59-4.52 4.95-5.51 1.34-.58 2.8-.84 4.26-.74V9.52c-1.12-.07-2.26.23-3.17.91-.98.71-1.58 1.86-1.61 3.08-.05 1.5.76 2.93 2.08 3.64 1.25.7 2.82.63 4-.18.89-.59 1.41-1.59 1.43-2.66V.02z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/inovindodigitalmedia"
+                target="_blank"
+                class="w-8 h-8 bg-gradient-to-tr from-yellow-500 via-pink-500 to-purple-600 text-white rounded flex items-center justify-center hover:opacity-80 transition"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.facebook.com/inovindo"
+                target="_blank"
+                class="w-8 h-8 bg-blue-600 text-white rounded flex items-center justify-center hover:opacity-80 transition"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div class="text-xs text-gray-500 tracking-wide">
+              Copyright © 2022 <span class="font-semibold">Inovindo</span>. All
+              Rights Reserved.
+            </div>
+          </div>
+        </footer>
+      </section>
+    </div>
+
+    <!-- "ADA PERTANYAAN?" -->
+    <div class="fixed bottom-6 right-6 z-50">
+      <a
+        href="https://api.whatsapp.com/send/?phone=%2B628562251196&text=Halo+saya+mau+konsultasi%2C+Mohon+segera+hubungi+saya..&type=phone_number&app_absent=0"
+        target="_blank"
+        class="bg-green-600 hover:bg-green-700 text-white px-4 py-2.5 rounded-full shadow-lg font-medium text-sm flex items-center space-x-2 transition-all duration-300 transform hover:scale-105"
+      >
+        <img
+          width="20"
+          height="20"
+          src="https://img.icons8.com/color/50/whatsapp.png"
+          alt="whatsapp"
+        />
+        <span>Ada pertanyaan?</span>
+      </a>
+    </div>
+  </body>
+</html>
